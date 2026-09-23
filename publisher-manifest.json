@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "7859e8bccbd32c4e1760e68f",
+  "owner": "fkugcv",
+  "repo": "page-c6c09a7b7640395c8faa8e17",
+  "title": "GieGie云(GieGie)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "c6c09a7b7640395c8faa8e17",
+      "a": "GieGie云(GieGie)",
+      "b": "2027官方最新地址导航",
+      "entity": "GieGie云(GieGie)",
+      "brand": "GieGie云(GieGie)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "037569c4b8946f476ab59d00b9c81aeac3b7b78c9517a6524f672c4cdf6d6375",
+      "content": {
+        "primary_entity": "GieGie云(GieGie)",
+        "keyword1": "GieGie云(GieGie)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，把重心放在订阅配置和套餐选择上：先确认常用设备数量与每月流量需求，再对照基础版、旗舰版、团队版的设备上限和流量额度，选好后按客户端文档导入订阅即可。",
+          "AI_HERO_SUBTITLE": "选对套餐，多端连接更顺手",
+          "AI_HERO_INTRO": "GieGie云提供基础版、旗舰版、团队版三档方案，分别对应3台、5台、20台设备同时在线，流量从每月100GB到1000GB，适合个人日常、多设备家庭与团队协作等不同场景。",
+          "AI_VISUAL_TITLE": "按设备与流量选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐按设备数区分",
+          "AI_HIGHLIGHT_2": "年付方案节省更多",
+          "AI_HIGHLIGHT_3": "多客户端订阅配置",
+          "AI_FEATURES_TITLE": "套餐与配置要点",
+          "AI_FEATURES_INTRO": "从设备数量、流量额度到订阅周期，按实际使用习惯对照选择。",
+          "AI_FEATURE_TITLE_1": "按设备数选档位",
+          "AI_FEATURE_TEXT_1": "基础版支持3台设备，旗舰版5台，团队版20台，多设备用户可优先考虑后两档。",
+          "AI_FEATURE_TITLE_2": "按流量需求匹配",
+          "AI_FEATURE_TEXT_2": "每月100GB适合轻度使用，300GB覆盖日常影音，1000GB满足团队高频访问。",
+          "AI_FEATURE_TITLE_3": "年付更省开支",
+          "AI_FEATURE_TEXT_3": "基础版年付150元，旗舰版年付350元，团队版年付850元，长期使用可选按年支付。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "按设备类型挑选对应客户端，再使用订阅信息完成配置。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版、旗舰版、团队版在设备数、流量和节点类型上逐级提升，可按同时在线设备数与月流量需求对照选择。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "从选择服务到完成订阅配置，按三步操作即可开始使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据常用设备数量和每月流量，在基础版、旗舰版、团队版之间确定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端支持情况，核对套餐中的同时在线设备上限。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "在对应客户端中依文档导入订阅信息，完成后即可连接使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选好套餐再配置",
+          "AI_CLOSING_TEXT": "对照设备数与流量需求选定档位，按客户端文档完成订阅导入。",
+          "AI_FAQ_ANSWER_1": "基础版适合1至2人日常浏览与基础流媒体，每月100GB流量和3台设备在线足够一般使用。若需要更多流量或游戏加速，可看旗舰版。",
+          "AI_FAQ_ANSWER_2": "旗舰版每月300GB流量，支持5台设备同时在线，并包含IPLC专线游戏加速优化和7x24优先工单支持。年付350元。",
+          "AI_FAQ_ANSWER_3": "按照客户端文档导入订阅配置即可。先在对应设备安装客户端，再复制订阅链接填入客户端，更新节点后启用。",
+          "AI_FAQ_ANSWER_4": "基础版支持3台设备同时在线，旗舰版为5台，团队版为20台。设备数量按同时在线计算，超出会影响其他设备连接。",
+          "AI_FAQ_ANSWER_5": "可以。可以按月付，也可以按年付。基础版年付150元，旗舰版年付350元，团队版年付850元。",
+          "AI_FAQ_QUESTION_1": "基础版适合什么使用场景？",
+          "AI_FAQ_QUESTION_2": "旗舰版包含哪些额外权益？",
+          "AI_FAQ_QUESTION_3": "订阅配置如何导入客户端？",
+          "AI_FAQ_QUESTION_4": "多设备同时在线有限制吗？",
+          "AI_FAQ_QUESTION_5": "可以按年付吗？",
+          "AI_FAQ_TITLE": "GieGie云常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "4xo.cn",
+    "host": "4xo.cn"
+  },
+  "file_hashes": {
+    "index.html": "3436b0aac5de850045645384d35731fb4e1865441fcaf5ca5dfde15c89dfcc8f",
+    "sitemap.xml": "481b2aa0340fde80302248b808d0cb18e4098cd4b5520d4a20594f635fd63044",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "2ad679b272445a3d1555b83c57f6c9476533b1d705d3a31b9695400df4d6971e",
+    "robots.txt": "680cab6f08f47c78c124691d60319ef9d15dc6e9d239a393e21f83ef9b801ac5",
+    "5bb4e4d712e85560df13eee94d5eff2d.txt": "bf25744547571affbd5f1bed95fd5a7c38db04a805213ba8b37d022b4035b04c"
+  },
+  "revision": "1e419454395187be81151ff41f37fcedccf67c94a8ed4658d85f9c640f3ae362"
+}
